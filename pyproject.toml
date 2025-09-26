@@ -1,0 +1,20 @@
+[project]
+name = "smart-energy-analytics"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "django>=5.2.6",
+    "django-allauth>=65.11.2",
+    "django-cors-headers>=4.9.0",
+    "django-graphql-playground>=1.0",
+    "graphene-django>=3.2.3",
+    "graphene-mongo>=0.4.4",
+    "graphql-core>=3.2.6",
+    "mongoengine>=0.29.1",
+    "numpy>=2.3.3",
+    "pandas>=2.3.2",
+    "pymongo>=4.15.1",
+    "python-decouple>=3.8",
+]

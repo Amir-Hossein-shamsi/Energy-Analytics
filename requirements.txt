@@ -1,0 +1,12 @@
+Django
+mongoengine
+pymongo
+graphene-django
+graphql-core
+pandas
+numpy
+graphene_mongo
+python-decouple
+django-graphql-playground
+django-allauth
+django-cors-headers
